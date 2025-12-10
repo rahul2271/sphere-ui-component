@@ -165,7 +165,7 @@ function Particles({ mode, text }) {
       <bufferGeometry />
       <pointsMaterial
         size={0.045}
-        color={mode === "sphere" ? "#8c00ff" : "#8c00ff"} // neon sphere vs white text
+        color={mode === "sphere" ? "#a434ff" : "#a434ff"} // neon sphere vs white text
         transparent
         opacity={0.95}
         sizeAttenuation
